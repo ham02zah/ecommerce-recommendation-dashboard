@@ -1,0 +1,10 @@
+{
+    "hit_rate_at_5": 0.108,
+    "hit_rate_at_10": 0.16,
+    "evaluated_customers": 1000,
+    "catalog_coverage": 0.6514285714285715,
+    "total_transactions": 17934,
+    "total_customers": 4274,
+    "total_products": 700,
+    "total_revenue": 6911538.2700000005
+}
